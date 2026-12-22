@@ -1,0 +1,7 @@
+# AgriSense — 5-Minute Live Demo Script
+
+1. **0:00–0:45 — Problem & Study Area:** Open `http://localhost:8501` (`streamlit run app/Dashboard.py --server.enableCORS false --server.enableXsrfProtection false`). Explain why Haveli peri-urban farmers lack rural air monitors and why raw AQI/NO2 numbers fail farmers.
+2. **0:45–1:45 — Plot Selection & WorldCover Gate:** Select *Uruli Kanchan — Grapes & Pomegranate* (or paste an irregular GeoJSON Polygon in the sidebar). Show the ESA WorldCover cropland gate (`PASS`) and mandatory label/KVK override disclaimer.
+3. **1:45–3:00 — Farmer Home, Disaster Alerts & Marathi Voice:** Switch language to **मराठी (Marathi)** in the sidebar. Walk through the color-coded Disaster Banner, *"Can I Spray Today?"* / *"When Should I Irrigate?"* cards, numbered primary precautions, and click **🔊 Listen / ऐका (`mr-IN`)** to play the safety-verified Marathi voice plan. Trigger **Send Disaster Alert Now** in dry-run mode.
+4. **3:00–4:00 — Live Plume Map & Crop Stress Lab:** Open Tab 2 (upwind MIDC/fire plume tracks + 48h weather) and Tab 3 (VSURS stomatal opening vs. NDRE/NDMI drought-vs-pollution disentangler).
+5. **4:00–5:00 — Audit Certificate & Reproducibility:** Open Tab 4, point out the OpenAQ 25 km unit-calibration disclaimer, download the SHA-256 JSON/PDF certificate, and show `python generate_report.py --lang mr` generating the self-contained `haveli_pollution_report.html`.

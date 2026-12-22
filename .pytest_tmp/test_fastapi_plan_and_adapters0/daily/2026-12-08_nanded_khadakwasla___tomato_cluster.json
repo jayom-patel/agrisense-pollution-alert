@@ -1,0 +1,399 @@
+{
+  "plot": {
+    "area_ha": 1786.799,
+    "centroid": [
+      18.449,
+      73.795
+    ],
+    "is_irregular_polygon": false
+  },
+  "landcover_gate": {
+    "area_ha": 1786.799,
+    "cropland_pct": 68.5,
+    "built_up_pct": 14.0,
+    "tree_grass_other_pct": 17.5,
+    "passes_farmland_gate": true,
+    "sentinel5p_scenes_available": true,
+    "openaq_proxy_available": true,
+    "gate_status": "PASS",
+    "message": "Verified agricultural parcel (68.5% cropland, 1786.80 ha).",
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    }
+  },
+  "plot_zones": {
+    "area_ha": 1786.799,
+    "window_days": 30,
+    "weak_cells": [],
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    },
+    "cells": [
+      {
+        "cell_id": "Z-11-NW",
+        "row": 0,
+        "col": 0,
+        "edge_label": "NW",
+        "bbox": [
+          73.775,
+          18.455333,
+          73.788333,
+          18.468
+        ],
+        "ndvi_median": 0.5581,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-12-N",
+        "row": 0,
+        "col": 1,
+        "edge_label": "N",
+        "bbox": [
+          73.788333,
+          18.455333,
+          73.801667,
+          18.468
+        ],
+        "ndvi_median": 0.645,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-13-NE",
+        "row": 0,
+        "col": 2,
+        "edge_label": "NE",
+        "bbox": [
+          73.801667,
+          18.455333,
+          73.815,
+          18.468
+        ],
+        "ndvi_median": 0.5833,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-21-W",
+        "row": 1,
+        "col": 0,
+        "edge_label": "W",
+        "bbox": [
+          73.775,
+          18.442667,
+          73.788333,
+          18.455333
+        ],
+        "ndvi_median": 0.5085,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-22-Center",
+        "row": 1,
+        "col": 1,
+        "edge_label": "Center",
+        "bbox": [
+          73.788333,
+          18.442667,
+          73.801667,
+          18.455333
+        ],
+        "ndvi_median": 0.4874,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-23-E",
+        "row": 1,
+        "col": 2,
+        "edge_label": "E",
+        "bbox": [
+          73.801667,
+          18.442667,
+          73.815,
+          18.455333
+        ],
+        "ndvi_median": 0.6456,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-31-SW",
+        "row": 2,
+        "col": 0,
+        "edge_label": "SW",
+        "bbox": [
+          73.775,
+          18.43,
+          73.788333,
+          18.442667
+        ],
+        "ndvi_median": 0.6189,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-32-S",
+        "row": 2,
+        "col": 1,
+        "edge_label": "S",
+        "bbox": [
+          73.788333,
+          18.43,
+          73.801667,
+          18.442667
+        ],
+        "ndvi_median": 0.5612,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-33-SE",
+        "row": 2,
+        "col": 2,
+        "edge_label": "SE",
+        "bbox": [
+          73.801667,
+          18.43,
+          73.815,
+          18.442667
+        ],
+        "ndvi_median": 0.5905,
+        "status": "healthy"
+      }
+    ]
+  },
+  "pw_cpsi": {
+    "crop": "Tomato",
+    "growth_stage": "Flowering/Pollination",
+    "window_days": 14,
+    "cpsi_score": 35.06,
+    "stress_band": "Moderate",
+    "trend": "falling",
+    "stage_weight_applied": 1.4,
+    "indicative_yield_at_risk_pct": [
+      2.2,
+      7.6
+    ],
+    "is_indicative": true,
+    "uncertainty_note": "INDICATIVE estimate only (±2.7% model uncertainty; provenance: inferred, confidence: medium). Field-level yield depends on cultivar, irrigation, and pest pressure.",
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    }
+  },
+  "paow": {
+    "crop": "Tomato",
+    "growth_stage": "Flowering/Pollination",
+    "rainfast_class": "standard_4h",
+    "windows_by_operation": {
+      "pesticide_spray": [
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-09T11:00:00Z",
+          "end_timestamp_utc": "2026-12-09T12:00:00Z",
+          "start_ist_hour": 16,
+          "end_ist_hour": 17,
+          "duration_hours": 2,
+          "suitability_score": 66.0,
+          "avg_wind_ms": 2.83,
+          "avg_ventilation_index": 2551.0,
+          "reason": "Wind 2.83 m/s, ventilation 2551 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-10T03:00:00Z",
+          "end_timestamp_utc": "2026-12-10T04:00:00Z",
+          "start_ist_hour": 8,
+          "end_ist_hour": 9,
+          "duration_hours": 2,
+          "suitability_score": 65.2,
+          "avg_wind_ms": 2.9,
+          "avg_ventilation_index": 2623.0,
+          "reason": "Wind 2.9 m/s, ventilation 2623 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-09T03:00:00Z",
+          "end_timestamp_utc": "2026-12-09T05:00:00Z",
+          "start_ist_hour": 8,
+          "end_ist_hour": 10,
+          "duration_hours": 3,
+          "suitability_score": 62.6,
+          "avg_wind_ms": 3.12,
+          "avg_ventilation_index": 3225.0,
+          "reason": "Wind 3.12 m/s, ventilation 3225 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "foliar_fertilizer": [
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-08T12:00:00Z",
+          "end_timestamp_utc": "2026-12-08T13:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 18,
+          "duration_hours": 2,
+          "suitability_score": 74.7,
+          "avg_wind_ms": 2.03,
+          "avg_ventilation_index": 1182.0,
+          "reason": "Wind 2.03 m/s, ventilation 1182 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-09T12:00:00Z",
+          "end_timestamp_utc": "2026-12-09T13:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 18,
+          "duration_hours": 2,
+          "suitability_score": 72.8,
+          "avg_wind_ms": 2.21,
+          "avg_ventilation_index": 1267.0,
+          "reason": "Wind 2.21 m/s, ventilation 1267 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-10T01:00:00Z",
+          "end_timestamp_utc": "2026-12-10T04:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 9,
+          "duration_hours": 4,
+          "suitability_score": 72.6,
+          "avg_wind_ms": 2.24,
+          "avg_ventilation_index": 1547.0,
+          "reason": "Wind 2.24 m/s, ventilation 1547 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "leaf_wash": [],
+      "soil_fertilizer": [
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-08T12:00:00Z",
+          "end_timestamp_utc": "2026-12-08T13:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 18,
+          "duration_hours": 2,
+          "suitability_score": 81.8,
+          "avg_wind_ms": 2.03,
+          "avg_ventilation_index": 1182.0,
+          "reason": "Wind 2.03 m/s, ventilation 1182 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-09T01:00:00Z",
+          "end_timestamp_utc": "2026-12-09T13:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 18,
+          "duration_hours": 13,
+          "suitability_score": 76.0,
+          "avg_wind_ms": 3.2,
+          "avg_ventilation_index": 3666.0,
+          "reason": "Wind 3.2 m/s, ventilation 3666 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-10T01:00:00Z",
+          "end_timestamp_utc": "2026-12-10T11:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 16,
+          "duration_hours": 11,
+          "suitability_score": 74.8,
+          "avg_wind_ms": 3.44,
+          "avg_ventilation_index": 4223.0,
+          "reason": "Wind 3.44 m/s, ventilation 4223 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "irrigation": [
+        {
+          "operation": "irrigation",
+          "start_timestamp_utc": "2026-12-08T12:00:00Z",
+          "end_timestamp_utc": "2026-12-09T03:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 8,
+          "duration_hours": 16,
+          "suitability_score": 96.0,
+          "avg_wind_ms": 1.71,
+          "avg_ventilation_index": 565.0,
+          "reason": "Wind 1.71 m/s, ventilation 565 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "irrigation",
+          "start_timestamp_utc": "2026-12-09T12:00:00Z",
+          "end_timestamp_utc": "2026-12-10T03:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 8,
+          "duration_hours": 16,
+          "suitability_score": 96.0,
+          "avg_wind_ms": 1.73,
+          "avg_ventilation_index": 559.0,
+          "reason": "Wind 1.73 m/s, ventilation 559 m²/s, rainfast (4h) clear."
+        }
+      ]
+    },
+    "flagged_typical_hours_count": 9,
+    "total_daytime_hours_checked": 10,
+    "avoided_input_waste_inr_per_ha": 1305.0,
+    "avoided_water_waste_l_per_ha": 450.0,
+    "assumptions_note": "Assumes spray input cost INR 1450/ha and manual leaf-wash volume 450 L/ha (from rules/thresholds.yaml); 9/10 typical 11:00–15:00 spray hours flagged."
+  },
+  "upcoming_disasters": [
+    {
+      "hazard_id": "HEAT_DRY_STRESS",
+      "severity": "WARNING",
+      "title_en": "Heatwave & Severe Dry-Air Wilting Risk",
+      "title_mr": "उष्णतेची लाट व पीक कोमेजण्याचा धोका",
+      "title_hi": "लू / अत्यधिक गर्मी व फसल मुरझाने का खतरा",
+      "timing_text": "Afternoon peak (12:00–16:00 IST)",
+      "trigger_metric": "Max Temp: 34.4°C | Peak VPD: 3.52 kPa",
+      "precautions_en": [
+        "Provide light evening or early-morning drip irrigation to cool the root zone.",
+        "Spread dry straw/organic mulch around plant bases to lock in soil moisture.",
+        "Avoid transplanting seedlings or applying harsh foliar chemicals during afternoon heat."
+      ],
+      "precautions_mr": [
+        "मुळांना थंडावा मिळण्यासाठी सकाळी किंवा संध्याकाळी हलके ठिबक सिंचन द्या.",
+        "ओलावा टिकवण्यासाठी झाडांच्या बुंध्याशी पालापाचोळ्याचे आच्छादन (मल्चिंग) करा.",
+        "दुपारच्या उन्हात रोपांची पुनर्लागवड किंवा तीव्र रासायनिक फवारणी टाळा."
+      ],
+      "precautions_hi": [
+        "जड़ों को ठंडा रखने के लिए सुबह या शाम हल्की ड्रिप सिंचाई करें।",
+        "नमी बचाने के लिए पौधों के पास पुआल या जैविक मल्च बिछाएं।",
+        "दोपहर की तेज धूप में रोपाई या तेज रासायनिक छिड़काव न करें।"
+      ]
+    }
+  ],
+  "verified_advisory": {
+    "passed": true,
+    "missing_atom_ids": [],
+    "banned_matches": [],
+    "used_fallback_template": false,
+    "final_text": "[Tomato | Flowering/Pollination | Stress: Moderate (indicative)]\nशांत व कोरड्या हवामानात फवारणीसाठी सुरक्षित वेळ उपलब्ध आहे.\nWindow (IST): 16:00-17:00\nआज नेहमीच्या वेळेनुसार सिंचन सुरक्षित आहे.\nपिकांचे अवशेष जाळू नका; मल्चिंग, बेलिंग किंवा KVK/FPO अवजारे बँक मदतीचा वापर करा.\nही केवळ सामान्य मार्गदर्शक सूचना आहे. उत्पादनावरील लेबल सूचना आणि स्थानिक कृषी अधिकारी / KVK यांचा सल्ला नेहमी अंतिम समजावा."
+  },
+  "provenance": {
+    "s5p": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    },
+    "s2": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    },
+    "weather": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    }
+  }
+}

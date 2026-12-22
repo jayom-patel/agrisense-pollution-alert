@@ -1,0 +1,69 @@
+metadata:
+  schema_version: "1.0"
+  source: "WHO Global Air Quality Guidelines (2021), CPCB NAAQS (2009), & IMD/FAO Agromet Standards"
+  reviewed_by: "UNREVIEWED_DRAFT — literature constants require field calibration (see VERIFY.md)"
+
+sentinel5p:
+  native_resolution_km: [5.5, 3.5]
+  gee_resampled_scale_m: 1113
+  preferred_collection: "COPERNICUS/S5P/OFFL/L3_NO2"
+  nrt_fallback_collection: "COPERNICUS/S5P/NRTI/L3_NO2"
+  no2_mol_m2:
+    background: 2.5e-5
+    elevated: 1.1e-4
+    severe: 2.2e-4
+    source: "Sentinel-5P TROPOMI L3 Tropospheric NO2 regional percentiles"
+    reviewed_by: "UNREVIEWED_DRAFT"
+  so2_mol_m2:
+    background: 1.0e-4
+    elevated: 4.5e-4
+    severe: 9.0e-4
+    source: "Sentinel-5P TROPOMI L3 SO2 column thresholds (acid-deposition watch proxy)"
+    reviewed_by: "UNREVIEWED_DRAFT"
+  o3_mol_m2:
+    background: 0.115
+    elevated: 0.138
+    severe: 0.160
+    source: "Sentinel-5P TROPOMI L3 total column O3 (surface ozone is inferred watch-level only)"
+    reviewed_by: "UNREVIEWED_DRAFT"
+  aer_ai:
+    background: 0.20
+    elevated: 1.40
+    severe: 2.80
+    source: "Sentinel-5P UV Absorbing Aerosol Index smoke/dust bands"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+ground_aq_absolute_ug_m3:
+  no2_24h:
+    who_guideline: 25.0
+    cpcb_moderate: 40.0
+    cpcb_naaqs_limit: 80.0
+    severe: 120.0
+    source: "WHO AQG (2021) 24h NO2 = 25 ug/m3; CPCB NAAQS (2009) 24h NO2 = 80 ug/m3"
+    reviewed_by: "verified_literature"
+  pm25_24h:
+    who_guideline: 15.0
+    cpcb_naaqs_limit: 60.0
+    poor: 90.0
+    severe: 120.0
+    source: "WHO AQG (2021) 24h PM2.5 = 15 ug/m3; CPCB NAAQS (2009) 24h PM2.5 = 60 ug/m3"
+    reviewed_by: "verified_literature"
+  pm10_24h:
+    who_guideline: 45.0
+    cpcb_naaqs_limit: 100.0
+    poor: 250.0
+    severe: 350.0
+    source: "WHO AQG (2021) 24h PM10 = 45 ug/m3; CPCB NAAQS (2009) 24h PM10 = 100 ug/m3"
+    reviewed_by: "verified_literature"
+
+agronomy_operations:
+  max_safe_spray_wind_ms: 3.6
+  min_ventilation_pblh_m: 340.0
+  min_ventilation_index_m2_s: 900.0
+  rain_washoff_threshold_mm: 4.0
+  manual_wash_water_l_per_ha: 450.0
+  estimated_spray_cost_inr_per_ha: 1450.0
+  stale_data_max_age_days: 3
+  min_cropland_fraction_for_gate: 0.15
+  source: "FAO Spray Drift Guidelines & Haveli Farmer Input Cost Assumptions (indicative)"
+  reviewed_by: "UNREVIEWED_DRAFT"

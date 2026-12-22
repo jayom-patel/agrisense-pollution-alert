@@ -1,0 +1,54 @@
+{
+  "f2_loso_cv": [
+    {
+      "model_name": "AgriSense Ridge Downscaler",
+      "rmse": 3.576,
+      "mae": 2.921,
+      "r2": 0.9291,
+      "coverage_90": 0.913
+    },
+    {
+      "model_name": "Baseline: Raw S5P Linear",
+      "rmse": 7.667,
+      "mae": 6.509,
+      "r2": 0.674,
+      "coverage_90": 0.607
+    },
+    {
+      "model_name": "Baseline: Nearest Station",
+      "rmse": 9.542,
+      "mae": 7.935,
+      "r2": 0.4949,
+      "coverage_90": 0.533
+    },
+    {
+      "model_name": "Baseline: IDW Spatial",
+      "rmse": 9.322,
+      "mae": 7.94,
+      "r2": 0.518,
+      "coverage_90": 0.54
+    }
+  ],
+  "f1_stage_weight_sensitivity": [
+    {
+      "weight_delta_pct": -20.0,
+      "cpsi_score": 13.1
+    },
+    {
+      "weight_delta_pct": 0.0,
+      "cpsi_score": 16.38
+    },
+    {
+      "weight_delta_pct": 20.0,
+      "cpsi_score": 19.66
+    }
+  ],
+  "f3_paow_12month_backtest": {
+    "weeks_evaluated": 52,
+    "typical_midday_hours_checked": 520,
+    "paow_flagged_risky_hours": 434,
+    "flagged_fraction": 0.835,
+    "cumulative_avoided_input_waste_inr_per_ha": 62930.0,
+    "cumulative_avoided_water_l_per_ha": 5824.0
+  }
+}

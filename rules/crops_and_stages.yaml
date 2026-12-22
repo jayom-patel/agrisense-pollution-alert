@@ -1,0 +1,113 @@
+metadata:
+  schema_version: "1.0"
+  source: "FAO Crop Evapotranspiration / ICAR-Pune regional crop calendar & stomatal physiology literature"
+  reviewed_by: "UNREVIEWED_DRAFT — awaiting KVK / Marathi agronomist sign-off (see VERIFY.md)"
+
+crops:
+  Sugarcane:
+    t_opt_c: 30.0
+    t_min_c: 12.0
+    t_max_c: 44.0
+    vpd_opt_kpa: 1.4
+    vpd_crit_kpa: 3.2
+    acid_burn_sensitivity: 0.85
+    disease_wetting_risk: "low"
+    pollutant_weights: {no2: 0.30, so2: 0.25, o3: 0.30, aer_ai: 0.15}
+    stage_weights:
+      Seedling: 1.15
+      Vegetative: 1.00
+      Flowering/Pollination: 1.05
+      Fruiting/Maturity: 0.85
+      Maturity/Harvest: 0.80
+    source: "ICAR-IISR Sugarcane Physiology & Haveli Sugar-Belt Calendar"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+  Onion:
+    t_opt_c: 24.0
+    t_min_c: 8.0
+    t_max_c: 38.0
+    vpd_opt_kpa: 1.1
+    vpd_crit_kpa: 2.6
+    acid_burn_sensitivity: 1.10
+    disease_wetting_risk: "high"
+    pollutant_weights: {no2: 0.25, so2: 0.30, o3: 0.30, aer_ai: 0.15}
+    stage_weights:
+      Seedling: 1.25
+      Vegetative: 1.10
+      Flowering/Pollination: 1.20
+      Fruiting/Maturity: 0.95
+      Maturity/Harvest: 0.85
+    source: "ICAR-DOGR Rajgurunagar (Pune) Onion Agronomy Notes"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+  Tomato:
+    t_opt_c: 25.0
+    t_min_c: 10.0
+    t_max_c: 38.0
+    vpd_opt_kpa: 1.0
+    vpd_crit_kpa: 2.5
+    acid_burn_sensitivity: 1.20
+    disease_wetting_risk: "high"
+    pollutant_weights: {no2: 0.25, so2: 0.25, o3: 0.35, aer_ai: 0.15}
+    stage_weights:
+      Seedling: 1.25
+      Vegetative: 1.10
+      Flowering/Pollination: 1.40
+      Fruiting/Maturity: 1.05
+      Maturity/Harvest: 0.90
+    source: "ICAR-IIHR Tomato O3/SO2 Phytotoxicity & Haveli Extension Notes"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+  Grapes:
+    t_opt_c: 26.0
+    t_min_c: 10.0
+    t_max_c: 40.0
+    vpd_opt_kpa: 1.3
+    vpd_crit_kpa: 2.9
+    acid_burn_sensitivity: 1.35
+    disease_wetting_risk: "high"
+    pollutant_weights: {no2: 0.20, so2: 0.35, o3: 0.30, aer_ai: 0.15}
+    stage_weights:
+      Seedling: 1.10
+      Vegetative: 1.05
+      Flowering/Pollination: 1.45
+      Fruiting/Maturity: 1.25
+      Maturity/Harvest: 1.10
+    source: "ICAR-NRC Grapes (Manjari, Pune) Vineyard Sensitivity Table"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+  Pomegranate:
+    t_opt_c: 28.0
+    t_min_c: 10.0
+    t_max_c: 42.0
+    vpd_opt_kpa: 1.5
+    vpd_crit_kpa: 3.4
+    acid_burn_sensitivity: 1.00
+    disease_wetting_risk: "medium"
+    pollutant_weights: {no2: 0.25, so2: 0.25, o3: 0.30, aer_ai: 0.20}
+    stage_weights:
+      Seedling: 1.10
+      Vegetative: 0.95
+      Flowering/Pollination: 1.30
+      Fruiting/Maturity: 1.10
+      Maturity/Harvest: 0.95
+    source: "ICAR-NRCP Solapur/Pune Pomegranate Crop Advisory"
+    reviewed_by: "UNREVIEWED_DRAFT"
+
+  Leafy Vegetables:
+    t_opt_c: 22.0
+    t_min_c: 8.0
+    t_max_c: 36.0
+    vpd_opt_kpa: 0.9
+    vpd_crit_kpa: 2.2
+    acid_burn_sensitivity: 1.40
+    disease_wetting_risk: "medium"
+    pollutant_weights: {no2: 0.28, so2: 0.27, o3: 0.28, aer_ai: 0.17}
+    stage_weights:
+      Seedling: 1.35
+      Vegetative: 1.35
+      Flowering/Pollination: 1.25
+      Fruiting/Maturity: 1.20
+      Maturity/Harvest: 1.25
+    source: "Peri-Urban Leafy Vegetable Surface Deposition & Stomatal Sensitivity"
+    reviewed_by: "UNREVIEWED_DRAFT"

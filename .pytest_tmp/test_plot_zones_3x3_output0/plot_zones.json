@@ -1,0 +1,140 @@
+{
+  "area_ha": 1057.628,
+  "window_days": 30,
+  "weak_cells": [],
+  "provenance": {
+    "provenance": "inferred",
+    "confidence": "low",
+    "freshness": "stale",
+    "source_name": "Offline synthetic fallback (synthetic)",
+    "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+  },
+  "cells": [
+    {
+      "cell_id": "Z-11-NW",
+      "row": 0,
+      "col": 0,
+      "edge_label": "NW",
+      "bbox": [
+        73.96,
+        18.51,
+        73.97,
+        18.52
+      ],
+      "ndvi_median": 0.6275,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-12-N",
+      "row": 0,
+      "col": 1,
+      "edge_label": "N",
+      "bbox": [
+        73.97,
+        18.51,
+        73.98,
+        18.52
+      ],
+      "ndvi_median": 0.6633,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-13-NE",
+      "row": 0,
+      "col": 2,
+      "edge_label": "NE",
+      "bbox": [
+        73.98,
+        18.51,
+        73.99,
+        18.52
+      ],
+      "ndvi_median": 0.621,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-21-W",
+      "row": 1,
+      "col": 0,
+      "edge_label": "W",
+      "bbox": [
+        73.96,
+        18.5,
+        73.97,
+        18.51
+      ],
+      "ndvi_median": 0.5145,
+      "status": "moderate"
+    },
+    {
+      "cell_id": "Z-22-Center",
+      "row": 1,
+      "col": 1,
+      "edge_label": "Center",
+      "bbox": [
+        73.97,
+        18.5,
+        73.98,
+        18.51
+      ],
+      "ndvi_median": 0.6373,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-23-E",
+      "row": 1,
+      "col": 2,
+      "edge_label": "E",
+      "bbox": [
+        73.98,
+        18.5,
+        73.99,
+        18.51
+      ],
+      "ndvi_median": 0.574,
+      "status": "moderate"
+    },
+    {
+      "cell_id": "Z-31-SW",
+      "row": 2,
+      "col": 0,
+      "edge_label": "SW",
+      "bbox": [
+        73.96,
+        18.49,
+        73.97,
+        18.5
+      ],
+      "ndvi_median": 0.6334,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-32-S",
+      "row": 2,
+      "col": 1,
+      "edge_label": "S",
+      "bbox": [
+        73.97,
+        18.49,
+        73.98,
+        18.5
+      ],
+      "ndvi_median": 0.6619,
+      "status": "healthy"
+    },
+    {
+      "cell_id": "Z-33-SE",
+      "row": 2,
+      "col": 2,
+      "edge_label": "SE",
+      "bbox": [
+        73.98,
+        18.49,
+        73.99,
+        18.5
+      ],
+      "ndvi_median": 0.5757,
+      "status": "moderate"
+    }
+  ]
+}

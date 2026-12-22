@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.env.local
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated runtime artifacts & personal/farmer data
+data/alert_state.json
+data/alert_log.jsonl
+data/*.jsonl
+data/*.pdf
+data/*.json
+data/daily_plans/
+haveli_pollution_report.html
+*.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

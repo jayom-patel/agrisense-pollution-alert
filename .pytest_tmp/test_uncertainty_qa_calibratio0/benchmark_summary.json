@@ -1,0 +1,88 @@
+{
+  "ablation_study": [
+    {
+      "model": "(B1) Raw OpenAQ Proxy",
+      "precision": 0.377,
+      "recall": 1.0,
+      "f1_score": 0.548,
+      "false_alarm_rate": 0.55
+    },
+    {
+      "model": "(B2) Raw S5P + NDVI",
+      "precision": 0.333,
+      "recall": 1.0,
+      "f1_score": 0.5,
+      "false_alarm_rate": 0.667
+    },
+    {
+      "model": "(B3) VSURS w/o SAR/Disentangler",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.667,
+      "false_alarm_rate": 0.333
+    },
+    {
+      "model": "(Proposed) Full AgriGuard-VS",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_alarm_rate": 0.0
+    }
+  ],
+  "qa_calibration": [
+    {
+      "model_name": "QA-Filtered Linear Regression",
+      "n_samples": 14,
+      "r2": 0.9804,
+      "pearson_r": 0.9904,
+      "spearman_rho": 0.956,
+      "rmse_ug_m3": 2.288,
+      "mae_ug_m3": 1.736,
+      "mean_bias_ug_m3": 0.159
+    },
+    {
+      "model_name": "QA-Filtered Random Forest",
+      "n_samples": 14,
+      "r2": 0.7583,
+      "pearson_r": 0.969,
+      "spearman_rho": 0.9283,
+      "rmse_ug_m3": 8.042,
+      "mae_ug_m3": 5.94,
+      "mean_bias_ug_m3": -3.796
+    }
+  ],
+  "spatial_did": {
+    "n_treated_parcels": 12,
+    "n_control_parcels": 12,
+    "treated_pre_mean": 0.4627,
+    "treated_post_mean": 0.3813,
+    "control_pre_mean": 0.4625,
+    "control_post_mean": 0.4558,
+    "did_estimate": -0.0746,
+    "std_error": 0.0088,
+    "t_stat": -8.447,
+    "p_value": 0.0,
+    "significant_at_05": true
+  },
+  "sample_uncertainty": {
+    "vsurs_point_estimate": 58.5,
+    "data_confidence_pct": 79.1,
+    "ci_95_low": 50.42,
+    "ci_95_high": 66.95,
+    "cloud_penalty_pct": 4.2,
+    "revisit_lag_penalty_pct": 3.5,
+    "sar_gap_penalty_pct": 2.7,
+    "distance_decay_factor": 0.664
+  },
+  "artifacts": {
+    "figures": [
+      "C:\\Users\\user\\EDI-PROJECT\\.pytest_tmp\\test_uncertainty_qa_calibratio0\\figures\\fig1_ablation_comparison.png",
+      "C:\\Users\\user\\EDI-PROJECT\\.pytest_tmp\\test_uncertainty_qa_calibratio0\\figures\\fig2_spatial_did_parallel_trends.png"
+    ],
+    "tables": {
+      "ablation": "C:\\Users\\user\\EDI-PROJECT\\.pytest_tmp\\test_uncertainty_qa_calibratio0\\tables\\table1_ablation_study.tex",
+      "qa_calibration": "C:\\Users\\user\\EDI-PROJECT\\.pytest_tmp\\test_uncertainty_qa_calibratio0\\tables\\table2_qa_calibration.tex",
+      "spatial_did": "C:\\Users\\user\\EDI-PROJECT\\.pytest_tmp\\test_uncertainty_qa_calibratio0\\tables\\table3_spatial_did.tex"
+    }
+  }
+}

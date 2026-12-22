@@ -1,0 +1,2 @@
+{"timestamp_utc": "2026-12-04T08:00:00Z", "parcel_id": "Parcel-A", "previous_state": "NORMAL", "new_state": "WATCH", "channel": "whatsapp", "mode": "dry_run", "provider_sid": "DRYRUN-Parcel-A-080000", "message": "Watch alert"}
+{"timestamp_utc": "2026-12-04T10:00:00Z", "parcel_id": "Parcel-A", "previous_state": "WATCH", "new_state": "CRITICAL", "channel": "whatsapp", "mode": "dry_run", "provider_sid": "DRYRUN-Parcel-A-100000", "message": "Critical alert"}

@@ -1,0 +1,450 @@
+{
+  "plot": {
+    "area_ha": 1439.528,
+    "centroid": [
+      18.5075,
+      73.9775
+    ],
+    "is_irregular_polygon": false
+  },
+  "landcover_gate": {
+    "area_ha": 1439.528,
+    "cropland_pct": 68.5,
+    "built_up_pct": 14.0,
+    "tree_grass_other_pct": 17.5,
+    "passes_farmland_gate": true,
+    "sentinel5p_scenes_available": true,
+    "openaq_proxy_available": true,
+    "gate_status": "PASS",
+    "message": "Verified agricultural parcel (68.5% cropland, 1439.53 ha).",
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    }
+  },
+  "plot_zones": {
+    "area_ha": 1439.528,
+    "window_days": 30,
+    "weak_cells": [
+      "Z-11-NW"
+    ],
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    },
+    "cells": [
+      {
+        "cell_id": "Z-11-NW",
+        "row": 0,
+        "col": 0,
+        "edge_label": "NW",
+        "bbox": [
+          73.96,
+          18.513333,
+          73.971667,
+          18.525
+        ],
+        "ndvi_median": 0.4326,
+        "status": "weak"
+      },
+      {
+        "cell_id": "Z-12-N",
+        "row": 0,
+        "col": 1,
+        "edge_label": "N",
+        "bbox": [
+          73.971667,
+          18.513333,
+          73.983333,
+          18.525
+        ],
+        "ndvi_median": 0.649,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-13-NE",
+        "row": 0,
+        "col": 2,
+        "edge_label": "NE",
+        "bbox": [
+          73.983333,
+          18.513333,
+          73.995,
+          18.525
+        ],
+        "ndvi_median": 0.6267,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-21-W",
+        "row": 1,
+        "col": 0,
+        "edge_label": "W",
+        "bbox": [
+          73.96,
+          18.501667,
+          73.971667,
+          18.513333
+        ],
+        "ndvi_median": 0.4551,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-22-Center",
+        "row": 1,
+        "col": 1,
+        "edge_label": "Center",
+        "bbox": [
+          73.971667,
+          18.501667,
+          73.983333,
+          18.513333
+        ],
+        "ndvi_median": 0.5811,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-23-E",
+        "row": 1,
+        "col": 2,
+        "edge_label": "E",
+        "bbox": [
+          73.983333,
+          18.501667,
+          73.995,
+          18.513333
+        ],
+        "ndvi_median": 0.5612,
+        "status": "moderate"
+      },
+      {
+        "cell_id": "Z-31-SW",
+        "row": 2,
+        "col": 0,
+        "edge_label": "SW",
+        "bbox": [
+          73.96,
+          18.49,
+          73.971667,
+          18.501667
+        ],
+        "ndvi_median": 0.6414,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-32-S",
+        "row": 2,
+        "col": 1,
+        "edge_label": "S",
+        "bbox": [
+          73.971667,
+          18.49,
+          73.983333,
+          18.501667
+        ],
+        "ndvi_median": 0.6871,
+        "status": "healthy"
+      },
+      {
+        "cell_id": "Z-33-SE",
+        "row": 2,
+        "col": 2,
+        "edge_label": "SE",
+        "bbox": [
+          73.983333,
+          18.49,
+          73.995,
+          18.501667
+        ],
+        "ndvi_median": 0.6575,
+        "status": "healthy"
+      }
+    ]
+  },
+  "pw_cpsi": {
+    "crop": "Sugarcane",
+    "growth_stage": "Vegetative",
+    "window_days": 14,
+    "cpsi_score": 25.04,
+    "stress_band": "Moderate",
+    "trend": "falling",
+    "stage_weight_applied": 1.0,
+    "indicative_yield_at_risk_pct": [
+      1.3,
+      5.7
+    ],
+    "is_indicative": true,
+    "uncertainty_note": "INDICATIVE estimate only (±2.2% model uncertainty; provenance: inferred, confidence: medium). Field-level yield depends on cultivar, irrigation, and pest pressure.",
+    "provenance": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    }
+  },
+  "paow": {
+    "crop": "Sugarcane",
+    "growth_stage": "Vegetative",
+    "rainfast_class": "standard_4h",
+    "windows_by_operation": {
+      "pesticide_spray": [
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-09T11:00:00Z",
+          "end_timestamp_utc": "2026-12-09T12:00:00Z",
+          "start_ist_hour": 16,
+          "end_ist_hour": 17,
+          "duration_hours": 2,
+          "suitability_score": 66.0,
+          "avg_wind_ms": 2.83,
+          "avg_ventilation_index": 2551.0,
+          "reason": "Wind 2.83 m/s, ventilation 2551 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-10T03:00:00Z",
+          "end_timestamp_utc": "2026-12-10T04:00:00Z",
+          "start_ist_hour": 8,
+          "end_ist_hour": 9,
+          "duration_hours": 2,
+          "suitability_score": 65.2,
+          "avg_wind_ms": 2.9,
+          "avg_ventilation_index": 2623.0,
+          "reason": "Wind 2.9 m/s, ventilation 2623 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "pesticide_spray",
+          "start_timestamp_utc": "2026-12-09T03:00:00Z",
+          "end_timestamp_utc": "2026-12-09T05:00:00Z",
+          "start_ist_hour": 8,
+          "end_ist_hour": 10,
+          "duration_hours": 3,
+          "suitability_score": 62.6,
+          "avg_wind_ms": 3.12,
+          "avg_ventilation_index": 3225.0,
+          "reason": "Wind 3.12 m/s, ventilation 3225 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "foliar_fertilizer": [
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-09T12:00:00Z",
+          "end_timestamp_utc": "2026-12-09T13:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 18,
+          "duration_hours": 2,
+          "suitability_score": 72.8,
+          "avg_wind_ms": 2.21,
+          "avg_ventilation_index": 1267.0,
+          "reason": "Wind 2.21 m/s, ventilation 1267 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-10T01:00:00Z",
+          "end_timestamp_utc": "2026-12-10T04:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 9,
+          "duration_hours": 4,
+          "suitability_score": 72.6,
+          "avg_wind_ms": 2.24,
+          "avg_ventilation_index": 1547.0,
+          "reason": "Wind 2.24 m/s, ventilation 1547 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "foliar_fertilizer",
+          "start_timestamp_utc": "2026-12-09T01:00:00Z",
+          "end_timestamp_utc": "2026-12-09T05:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 10,
+          "duration_hours": 5,
+          "suitability_score": 69.8,
+          "avg_wind_ms": 2.52,
+          "avg_ventilation_index": 2144.0,
+          "reason": "Wind 2.52 m/s, ventilation 2144 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "leaf_wash": [
+        {
+          "operation": "leaf_wash",
+          "start_timestamp_utc": "2026-12-09T02:00:00Z",
+          "end_timestamp_utc": "2026-12-09T06:00:00Z",
+          "start_ist_hour": 7,
+          "end_ist_hour": 11,
+          "duration_hours": 5,
+          "suitability_score": 93.1,
+          "avg_wind_ms": 3.12,
+          "avg_ventilation_index": 3319.0,
+          "reason": "Wind 3.12 m/s, ventilation 3319 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "leaf_wash",
+          "start_timestamp_utc": "2026-12-10T02:00:00Z",
+          "end_timestamp_utc": "2026-12-10T06:00:00Z",
+          "start_ist_hour": 7,
+          "end_ist_hour": 11,
+          "duration_hours": 5,
+          "suitability_score": 93.1,
+          "avg_wind_ms": 3.22,
+          "avg_ventilation_index": 3572.0,
+          "reason": "Wind 3.22 m/s, ventilation 3572 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "soil_fertilizer": [
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-08T12:00:00Z",
+          "end_timestamp_utc": "2026-12-08T13:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 18,
+          "duration_hours": 2,
+          "suitability_score": 81.8,
+          "avg_wind_ms": 2.03,
+          "avg_ventilation_index": 1182.0,
+          "reason": "Wind 2.03 m/s, ventilation 1182 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-09T01:00:00Z",
+          "end_timestamp_utc": "2026-12-09T13:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 18,
+          "duration_hours": 13,
+          "suitability_score": 76.0,
+          "avg_wind_ms": 3.2,
+          "avg_ventilation_index": 3666.0,
+          "reason": "Wind 3.2 m/s, ventilation 3666 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "soil_fertilizer",
+          "start_timestamp_utc": "2026-12-10T01:00:00Z",
+          "end_timestamp_utc": "2026-12-10T11:00:00Z",
+          "start_ist_hour": 6,
+          "end_ist_hour": 16,
+          "duration_hours": 11,
+          "suitability_score": 74.8,
+          "avg_wind_ms": 3.44,
+          "avg_ventilation_index": 4223.0,
+          "reason": "Wind 3.44 m/s, ventilation 4223 m²/s, rainfast (4h) clear."
+        }
+      ],
+      "irrigation": [
+        {
+          "operation": "irrigation",
+          "start_timestamp_utc": "2026-12-09T12:00:00Z",
+          "end_timestamp_utc": "2026-12-10T03:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 8,
+          "duration_hours": 16,
+          "suitability_score": 96.0,
+          "avg_wind_ms": 1.73,
+          "avg_ventilation_index": 559.0,
+          "reason": "Wind 1.73 m/s, ventilation 559 m²/s, rainfast (4h) clear."
+        },
+        {
+          "operation": "irrigation",
+          "start_timestamp_utc": "2026-12-08T12:00:00Z",
+          "end_timestamp_utc": "2026-12-09T03:00:00Z",
+          "start_ist_hour": 17,
+          "end_ist_hour": 8,
+          "duration_hours": 16,
+          "suitability_score": 95.2,
+          "avg_wind_ms": 1.71,
+          "avg_ventilation_index": 565.0,
+          "reason": "Wind 1.71 m/s, ventilation 565 m²/s, rainfast (4h) clear."
+        }
+      ]
+    },
+    "flagged_typical_hours_count": 9,
+    "total_daytime_hours_checked": 10,
+    "avoided_input_waste_inr_per_ha": 1305.0,
+    "avoided_water_waste_l_per_ha": 112.0,
+    "assumptions_note": "Assumes spray input cost INR 1450/ha and manual leaf-wash volume 450 L/ha (from rules/thresholds.yaml); 9/10 typical 11:00–15:00 spray hours flagged."
+  },
+  "upcoming_disasters": [
+    {
+      "hazard_id": "TOXIC_PLUME",
+      "severity": "WARNING",
+      "title_en": "Toxic Air / Acidic Plume Approaching (Industrial/Urban Drift)",
+      "title_mr": "विषारी धूर / आम्ल-दाह हवा येत आहे (Industrial/Urban Drift)",
+      "title_hi": "जहरीला धुआं / एसिड झुलसा खतरा आ रहा है (Industrial/Urban Drift)",
+      "timing_text": "Expected in +1 to +1 hours",
+      "trigger_metric": "Plume Prob: 78% | VSURS: 3/100",
+      "precautions_en": [
+        "STOP all overhead sprinklers and foliar sprays immediately (wet leaves cause acid scorch).",
+        "Move irrigation to early morning (05:30–08:30) or evening (17:30–20:00) so stomata stay closed at peak smoke.",
+        "Cover sensitive seedlings/nursery beds if possible, and wash leaves gently ONLY after the plume passes."
+      ],
+      "precautions_mr": [
+        "तातडीने वरून फवारणी आणि स्प्रिंकलर बंद करा (ओल्या पानांवर आम्ल-दाह होतो).",
+        "दुपारचे पाणी देणे टाळून सकाळी ०५:३०–०८:३० किंवा संध्याकाळी १७:३०–२०:०० वाजता सिंचन करा.",
+        "लहान रोपांवर शक्य असल्यास आच्छादन घाला व धूर पूर्ण गेल्यानंतरच पानांवर हलके पाणी शिंपडा."
+      ],
+      "precautions_hi": [
+        "तुरंत स्प्रिंकलर व पत्तियों पर छिड़काव बंद करें (गीली पत्तियों पर एसिड झुलसा होता है)।",
+        "दोपहर में सिंचाई न करें; सुबह 05:30–08:30 या शाम 17:30–20:00 बजे सिंचाई करें।",
+        "संवेदनशील नर्सरी पौधों को ढकें और धुआं निकलने के बाद ही पत्तियों की हल्की धुलाई करें।"
+      ]
+    },
+    {
+      "hazard_id": "HEAT_DRY_STRESS",
+      "severity": "WARNING",
+      "title_en": "Heatwave & Severe Dry-Air Wilting Risk",
+      "title_mr": "उष्णतेची लाट व पीक कोमेजण्याचा धोका",
+      "title_hi": "लू / अत्यधिक गर्मी व फसल मुरझाने का खतरा",
+      "timing_text": "Afternoon peak (12:00–16:00 IST)",
+      "trigger_metric": "Max Temp: 34.4°C | Peak VPD: 3.52 kPa",
+      "precautions_en": [
+        "Provide light evening or early-morning drip irrigation to cool the root zone.",
+        "Spread dry straw/organic mulch around plant bases to lock in soil moisture.",
+        "Avoid transplanting seedlings or applying harsh foliar chemicals during afternoon heat."
+      ],
+      "precautions_mr": [
+        "मुळांना थंडावा मिळण्यासाठी सकाळी किंवा संध्याकाळी हलके ठिबक सिंचन द्या.",
+        "ओलावा टिकवण्यासाठी झाडांच्या बुंध्याशी पालापाचोळ्याचे आच्छादन (मल्चिंग) करा.",
+        "दुपारच्या उन्हात रोपांची पुनर्लागवड किंवा तीव्र रासायनिक फवारणी टाळा."
+      ],
+      "precautions_hi": [
+        "जड़ों को ठंडा रखने के लिए सुबह या शाम हल्की ड्रिप सिंचाई करें।",
+        "नमी बचाने के लिए पौधों के पास पुआल या जैविक मल्च बिछाएं।",
+        "दोपहर की तेज धूप में रोपाई या तेज रासायनिक छिड़काव न करें।"
+      ]
+    }
+  ],
+  "verified_advisory": {
+    "passed": true,
+    "missing_atom_ids": [],
+    "banned_matches": [],
+    "used_fallback_template": false,
+    "final_text": "[Sugarcane | Vegetative | Stress: Moderate (indicative)]\nहवा स्वच्छ व वारा शांत होईपर्यंत कीटकनाशक व पानांवरील फवारणी थांबवा.\nWindow (IST): 16:00-17:00\nआज नेहमीच्या वेळेनुसार सिंचन सुरक्षित आहे.\nपिकांचे अवशेष जाळू नका; मल्चिंग, बेलिंग किंवा KVK/FPO अवजारे बँक मदतीचा वापर करा.\nही केवळ सामान्य मार्गदर्शक सूचना आहे. उत्पादनावरील लेबल सूचना आणि स्थानिक कृषी अधिकारी / KVK यांचा सल्ला नेहमी अंतिम समजावा."
+  },
+  "provenance": {
+    "s5p": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    },
+    "s2": {
+      "provenance": "inferred",
+      "confidence": "medium",
+      "freshness": "stale",
+      "source_name": "Cached local dataset (cached)",
+      "note": ""
+    },
+    "weather": {
+      "provenance": "inferred",
+      "confidence": "low",
+      "freshness": "stale",
+      "source_name": "Offline synthetic fallback (synthetic)",
+      "note": "Synthetic fallback active; verify with live satellite/ground feeds."
+    }
+  }
+}

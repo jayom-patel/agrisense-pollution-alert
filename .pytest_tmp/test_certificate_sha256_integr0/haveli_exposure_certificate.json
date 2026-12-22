@@ -1,0 +1,435 @@
+{
+  "certificate_id": "AGVS-CERT-20261208-120511",
+  "issued_at_utc": "2026-12-08T12:05:11Z",
+  "issued_at_ist": "2026-12-08T17:35:11+05:30",
+  "system_version": "AgriGuard-VS 2.0",
+  "parcel": {
+    "parcel_name": "Uruli Kanchan — Grapes & Pomegranate",
+    "village": "Uruli Kanchan, Haveli",
+    "bbox_minlon_minlat_maxlon_maxlat": [
+      74.045,
+      18.455,
+      74.085,
+      18.495
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            74.045,
+            18.455
+          ],
+          [
+            74.085,
+            18.455
+          ],
+          [
+            74.085,
+            18.495
+          ],
+          [
+            74.045,
+            18.495
+          ],
+          [
+            74.045,
+            18.455
+          ]
+        ]
+      ]
+    },
+    "area_ha": 8.6,
+    "crop": "Grapes",
+    "growth_stage": "Flowering/Pollination"
+  },
+  "exposure_summary": {
+    "window_days": 30,
+    "peak_no2_mol_m2": 0.0001687,
+    "peak_so2_mol_m2": 0.00070764,
+    "peak_o3_mol_m2": 0.155446,
+    "peak_aer_ai": 2.2256,
+    "latest_vsurs_score": 12.75,
+    "latest_vsurs_tier": "Low",
+    "peak_vsurs_score": 82.42,
+    "ndre_anomaly_delta": -0.1209,
+    "ndmi_anomaly_delta": -0.0065,
+    "ndvi_anomaly_delta": -0.0681,
+    "stress_classification": "High-Probability Pollution-Induced Phytotoxicity",
+    "stress_optimal_lag_days": 5,
+    "stress_lag_correlation_r": 0.9683,
+    "stress_confidence_pct": 96.0
+  },
+  "openaq_calibration": {
+    "n_samples": 45,
+    "pearson_r": 0.9716,
+    "pearson_p": 1.4656811497719057e-28,
+    "spearman_rho": 0.8692,
+    "spearman_p": 9.776056472634105e-15,
+    "slope_ug_per_mol": 315128.04601271445,
+    "intercept_ug_m3": 2.984,
+    "rmse_ug_m3": 2.91,
+    "station_name": "Pune-Karve/Shivajinagar Proxy",
+    "proxy_distance_km": 16.4,
+    "unit_disclaimer": "Regional Proxy Disclaimer: 'Pune-Karve/Shivajinagar Proxy' lies ~16.4 km from the target parcel (25 km Pune search radius). Sentinel-5P measures vertical tropospheric column density (mol/m^2), whereas OpenAQ measures point surface concentration (ug/m^3); calibration aligns temporal trends via linear regression rather than direct unit equivalence."
+  },
+  "upwind_source_attribution": {
+    "source_attribution_tag": "Industrial/Urban Drift",
+    "dominant_source_name": "Upwind MIDC West",
+    "intersection_probability": 0.974,
+    "confidence_score": 96.0,
+    "arrival_window_hours": [
+      1,
+      1
+    ],
+    "peak_eta_hours": 1
+  },
+  "satellite_exposure_timeline": [
+    {
+      "date": "2026-11-05",
+      "no2_mol_m2": 9.881e-05,
+      "so2_mol_m2": 0.00036193,
+      "o3_mol_m2": 0.136525,
+      "aer_ai": 1.2353,
+      "ndvi": 0.6557,
+      "ndre": 0.466,
+      "ndmi": 0.3162,
+      "vsurs_score": 40.59
+    },
+    {
+      "date": "2026-11-06",
+      "no2_mol_m2": 0.00010181,
+      "so2_mol_m2": 0.00036972,
+      "o3_mol_m2": 0.135132,
+      "aer_ai": 1.0234,
+      "ndvi": 0.6319,
+      "ndre": 0.4529,
+      "ndmi": 0.319,
+      "vsurs_score": 39.04
+    },
+    {
+      "date": "2026-11-07",
+      "no2_mol_m2": 7.665e-05,
+      "so2_mol_m2": 0.00031871,
+      "o3_mol_m2": 0.133954,
+      "aer_ai": 0.7159,
+      "ndvi": 0.6103,
+      "ndre": 0.4312,
+      "ndmi": 0.3143,
+      "vsurs_score": 31.45
+    },
+    {
+      "date": "2026-11-08",
+      "no2_mol_m2": 7.355e-05,
+      "so2_mol_m2": 0.00025884,
+      "o3_mol_m2": 0.13279,
+      "aer_ai": 0.6401,
+      "ndvi": 0.6297,
+      "ndre": 0.4129,
+      "ndmi": 0.3088,
+      "vsurs_score": 27.16
+    },
+    {
+      "date": "2026-11-09",
+      "no2_mol_m2": 5.374e-05,
+      "so2_mol_m2": 0.00020834,
+      "o3_mol_m2": 0.1242,
+      "aer_ai": 0.5163,
+      "ndvi": 0.6051,
+      "ndre": 0.4057,
+      "ndmi": 0.308,
+      "vsurs_score": 16.13
+    },
+    {
+      "date": "2026-11-10",
+      "no2_mol_m2": 4.539e-05,
+      "so2_mol_m2": 0.00017979,
+      "o3_mol_m2": 0.125602,
+      "aer_ai": 0.6661,
+      "ndvi": 0.6061,
+      "ndre": 0.391,
+      "ndmi": 0.305,
+      "vsurs_score": 15.82
+    },
+    {
+      "date": "2026-11-11",
+      "no2_mol_m2": 3.843e-05,
+      "so2_mol_m2": 0.00013769,
+      "o3_mol_m2": 0.122796,
+      "aer_ai": 0.3903,
+      "ndvi": 0.6191,
+      "ndre": 0.4007,
+      "ndmi": 0.307,
+      "vsurs_score": 9.62
+    },
+    {
+      "date": "2026-11-12",
+      "no2_mol_m2": 5.158e-05,
+      "so2_mol_m2": 0.00013015,
+      "o3_mol_m2": 0.119161,
+      "aer_ai": 0.4934,
+      "ndvi": 0.605,
+      "ndre": 0.4222,
+      "ndmi": 0.3169,
+      "vsurs_score": 8.78
+    },
+    {
+      "date": "2026-11-13",
+      "no2_mol_m2": 4.097e-05,
+      "so2_mol_m2": 0.00016199,
+      "o3_mol_m2": 0.116008,
+      "aer_ai": 0.282,
+      "ndvi": 0.6127,
+      "ndre": 0.4442,
+      "ndmi": 0.2845,
+      "vsurs_score": 5.66
+    },
+    {
+      "date": "2026-11-14",
+      "no2_mol_m2": 3.901e-05,
+      "so2_mol_m2": 0.00013613,
+      "o3_mol_m2": 0.11829,
+      "aer_ai": 0.1872,
+      "ndvi": 0.6189,
+      "ndre": 0.4527,
+      "ndmi": 0.3038,
+      "vsurs_score": 5.37
+    },
+    {
+      "date": "2026-11-15",
+      "no2_mol_m2": 4.015e-05,
+      "so2_mol_m2": 0.00011142,
+      "o3_mol_m2": 0.117207,
+      "aer_ai": 0.2263,
+      "ndvi": 0.6298,
+      "ndre": 0.4394,
+      "ndmi": 0.3084,
+      "vsurs_score": 3.79
+    },
+    {
+      "date": "2026-11-16",
+      "no2_mol_m2": 4.862e-05,
+      "so2_mol_m2": 0.00012262,
+      "o3_mol_m2": 0.119886,
+      "aer_ai": 0.2861,
+      "ndvi": 0.6417,
+      "ndre": 0.4607,
+      "ndmi": 0.3112,
+      "vsurs_score": 7.4
+    },
+    {
+      "date": "2026-11-17",
+      "no2_mol_m2": 5.216e-05,
+      "so2_mol_m2": 0.000148,
+      "o3_mol_m2": 0.121857,
+      "aer_ai": 0.7545,
+      "ndvi": 0.6426,
+      "ndre": 0.4601,
+      "ndmi": 0.3082,
+      "vsurs_score": 13.06
+    },
+    {
+      "date": "2026-11-18",
+      "no2_mol_m2": 6.299e-05,
+      "so2_mol_m2": 0.00022713,
+      "o3_mol_m2": 0.128939,
+      "aer_ai": 0.4918,
+      "ndvi": 0.6397,
+      "ndre": 0.4628,
+      "ndmi": 0.2998,
+      "vsurs_score": 21.07
+    },
+    {
+      "date": "2026-11-19",
+      "no2_mol_m2": 8.2e-05,
+      "so2_mol_m2": 0.00029704,
+      "o3_mol_m2": 0.130931,
+      "aer_ai": 0.995,
+      "ndvi": 0.6285,
+      "ndre": 0.4711,
+      "ndmi": 0.3195,
+      "vsurs_score": 30.61
+    },
+    {
+      "date": "2026-11-20",
+      "no2_mol_m2": 0.00012244,
+      "so2_mol_m2": 0.00042595,
+      "o3_mol_m2": 0.136515,
+      "aer_ai": 1.1472,
+      "ndvi": 0.6228,
+      "ndre": 0.4448,
+      "ndmi": 0.3338,
+      "vsurs_score": 45.44
+    },
+    {
+      "date": "2026-11-21",
+      "no2_mol_m2": 0.00013499,
+      "so2_mol_m2": 0.00053015,
+      "o3_mol_m2": 0.1463,
+      "aer_ai": 1.8583,
+      "ndvi": 0.638,
+      "ndre": 0.4534,
+      "ndmi": 0.3108,
+      "vsurs_score": 62.45
+    },
+    {
+      "date": "2026-11-22",
+      "no2_mol_m2": 0.00016024,
+      "so2_mol_m2": 0.00065352,
+      "o3_mol_m2": 0.151818,
+      "aer_ai": 2.1555,
+      "ndvi": 0.6339,
+      "ndre": 0.457,
+      "ndmi": 0.333,
+      "vsurs_score": 76.25
+    },
+    {
+      "date": "2026-11-23",
+      "no2_mol_m2": 0.00016815,
+      "so2_mol_m2": 0.00070764,
+      "o3_mol_m2": 0.155446,
+      "aer_ai": 2.2256,
+      "ndvi": 0.6351,
+      "ndre": 0.4318,
+      "ndmi": 0.3262,
+      "vsurs_score": 82.42
+    },
+    {
+      "date": "2026-11-24",
+      "no2_mol_m2": 0.0001687,
+      "so2_mol_m2": 0.00064183,
+      "o3_mol_m2": 0.150884,
+      "aer_ai": 2.0959,
+      "ndvi": 0.6277,
+      "ndre": 0.4352,
+      "ndmi": 0.3307,
+      "vsurs_score": 75.62
+    },
+    {
+      "date": "2026-11-25",
+      "no2_mol_m2": 0.0001465,
+      "so2_mol_m2": 0.00055225,
+      "o3_mol_m2": 0.142755,
+      "aer_ai": 1.6362,
+      "ndvi": 0.6081,
+      "ndre": 0.401,
+      "ndmi": 0.3246,
+      "vsurs_score": 60.9
+    },
+    {
+      "date": "2026-11-26",
+      "no2_mol_m2": 0.00010552,
+      "so2_mol_m2": 0.00039214,
+      "o3_mol_m2": 0.136625,
+      "aer_ai": 1.3361,
+      "ndvi": 0.5974,
+      "ndre": 0.3741,
+      "ndmi": 0.3316,
+      "vsurs_score": 43.33
+    },
+    {
+      "date": "2026-11-27",
+      "no2_mol_m2": 7.247e-05,
+      "so2_mol_m2": 0.0002844,
+      "o3_mol_m2": 0.124169,
+      "aer_ai": 0.8139,
+      "ndvi": 0.5812,
+      "ndre": 0.3392,
+      "ndmi": 0.3453,
+      "vsurs_score": 23.3
+    },
+    {
+      "date": "2026-11-28",
+      "no2_mol_m2": 5.371e-05,
+      "so2_mol_m2": 0.00020516,
+      "o3_mol_m2": 0.120556,
+      "aer_ai": 0.4352,
+      "ndvi": 0.5776,
+      "ndre": 0.3392,
+      "ndmi": 0.3396,
+      "vsurs_score": 13.0
+    },
+    {
+      "date": "2026-11-29",
+      "no2_mol_m2": 5.43e-05,
+      "so2_mol_m2": 0.00014109,
+      "o3_mol_m2": 0.117796,
+      "aer_ai": 0.2776,
+      "ndvi": 0.574,
+      "ndre": 0.3507,
+      "ndmi": 0.3481,
+      "vsurs_score": 7.34
+    },
+    {
+      "date": "2026-11-30",
+      "no2_mol_m2": 5.02e-05,
+      "so2_mol_m2": 0.00016313,
+      "o3_mol_m2": 0.118641,
+      "aer_ai": 0.4118,
+      "ndvi": 0.5911,
+      "ndre": 0.3698,
+      "ndmi": 0.3424,
+      "vsurs_score": 9.27
+    },
+    {
+      "date": "2026-12-01",
+      "no2_mol_m2": 4.686e-05,
+      "so2_mol_m2": 0.00013156,
+      "o3_mol_m2": 0.117676,
+      "aer_ai": 0.5824,
+      "ndvi": 0.6097,
+      "ndre": 0.4001,
+      "ndmi": 0.3347,
+      "vsurs_score": 7.85
+    },
+    {
+      "date": "2026-12-02",
+      "no2_mol_m2": 3.721e-05,
+      "so2_mol_m2": 0.00014116,
+      "o3_mol_m2": 0.123313,
+      "aer_ai": 0.3753,
+      "ndvi": 0.6301,
+      "ndre": 0.4267,
+      "ndmi": 0.3428,
+      "vsurs_score": 9.9
+    },
+    {
+      "date": "2026-12-03",
+      "no2_mol_m2": 4.379e-05,
+      "so2_mol_m2": 0.0001522,
+      "o3_mol_m2": 0.1233,
+      "aer_ai": 0.334,
+      "ndvi": 0.6287,
+      "ndre": 0.4368,
+      "ndmi": 0.3296,
+      "vsurs_score": 10.84
+    },
+    {
+      "date": "2026-12-04",
+      "no2_mol_m2": 4.288e-05,
+      "so2_mol_m2": 0.0001512,
+      "o3_mol_m2": 0.122187,
+      "aer_ai": 0.3901,
+      "ndvi": 0.6415,
+      "ndre": 0.4519,
+      "ndmi": 0.3297,
+      "vsurs_score": 10.27
+    }
+  ],
+  "verification": {
+    "algorithm": "SHA-256",
+    "canonicalization": "json.dumps(sort_keys=True, separators=(',', ':'))",
+    "hashed_sections": [
+      "certificate_id",
+      "issued_at_utc",
+      "issued_at_ist",
+      "system_version",
+      "parcel",
+      "exposure_summary",
+      "openaq_calibration",
+      "upwind_source_attribution",
+      "satellite_exposure_timeline"
+    ],
+    "payload_sha256": "0d47416d97ab0322b08c56c83a477b4f10a801c015c595c6901e128b4a81879b"
+  }
+}
